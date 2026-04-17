@@ -1,0 +1,8 @@
+# No external packages needed!
+# This project uses only Python standard library + free Gemini API
+# Python 3.9+ required
+ 
+# Optional: install these for a nicer experience
+# pip install rich          ← colorful terminal output
+# pip install python-dotenv ← load API key from .env file
+ 
